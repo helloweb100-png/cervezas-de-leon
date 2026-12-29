@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cervezas de León · Depósito de cervezas en León, Guanajuato</title>
+<meta name="description" content="Depósito de cervezas en la Col. Vista Hermosa, León, Gto. Nacionales, importadas y artesanales bien frías. Consulta el horario y escríbenos por WhatsApp.">
+<meta name="theme-color" content="#0E0A07">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Cervezas de León">
+<meta property="og:title" content="Cervezas de León · Si tú tienes el tiempo, yo tengo la cerveza">
+<meta property="og:description" content="Nacionales, importadas y artesanales bien frías en la Col. Vista Hermosa, León, Gto. Escríbenos por WhatsApp.">
+<meta property="og:image" content="assets/img/vaso-bluemoon.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cervezas de León · Depósito de cervezas en León, Gto.">
+<meta name="twitter:description" content="Nacionales, importadas y artesanales bien frías. Escríbenos por WhatsApp.">
+<meta name="twitter:image" content="assets/img/vaso-bluemoon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;700&family=Yellowtail&display=swap">
+<script>
+  document.documentElement.classList.add('js');
+  setTimeout(function(){document.documentElement.classList.add('ready')},2600);
+</script>
+<noscript><style>#loader{display:none!important}</style></noscript>
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LiquorStore",
+  "name": "Cervezas de León",
+  "description": "Depósito de cervezas nacionales, importadas y artesanales en la Col. Vista Hermosa, León, Guanajuato.",
+  "image": "assets/img/015-foto.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Miguel de Cervantes Saavedra 615 B, Col. Vista Hermosa",
+    "addressLocality": "León",
+    "addressRegion": "Guanajuato",
+    "addressCountry": "MX"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "12:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "12:00", "closes": "22:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "18:00"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "¿Qué cervezas venden?", "acceptedAnswer": {"@type": "Answer", "text": "Nacionales, importadas y artesanales."} },
+    {"@type": "Question", "name": "¿Cuál es el horario?", "acceptedAnswer": {"@type": "Answer", "text": "Lunes, miércoles y jueves de 12:00 a 21:00; viernes y sábado de 12:00 a 22:00; domingo de 12:00 a 18:00. Los martes cerramos."} },
+    {"@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": {"@type": "Answer", "text": "En Miguel de Cervantes Saavedra 615 B, Col. Vista Hermosa, León, Guanajuato."} },
+    {"@type": "Question", "name": "¿Cómo sé si tienen la cerveza que busco?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos por WhatsApp y te confirmamos."} },
+    {"@type": "Question", "name": "¿Venden a menores de edad?", "acceptedAnswer": {"@type": "Answer", "text": "No. Venta solo a mayores de edad."} }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Sprite SVG reutilizable -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="cap" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="15.5" fill="none" stroke="#E4262B" stroke-width="4" stroke-dasharray="2.6 2.6"/>
+      <circle cx="20" cy="20" r="13.5" fill="#E4262B"/>
+      <text x="20" y="25" text-anchor="middle" font-family="Bricolage Grotesque,Arial Black,sans-serif" font-weight="800" font-size="13" fill="#FFE7B0">CL</text>
+    </symbol>
+    <symbol id="hop" viewBox="0 0 40 40">
+      <path fill="#E4262B" d="M20 2c2 7 6 11 18 18-12 7-16 11-18 18-2-7-6-11-18-18C14 13 18 9 20 2z"/>
+    </symbol>
+    <symbol id="wa-ico" viewBox="0 0 32 32">
+      <path fill="currentColor" d="M16.003 3C8.83 3 3 8.83 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.7-1.71A12.93 12.93 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16.003 3zm0 23.7c-2 0-3.95-.54-5.65-1.56l-.4-.24-3.98 1.02 1.06-3.88-.26-.4A10.7 10.7 0 0 1 5.3 16c0-5.9 4.8-10.7 10.7-10.7S26.7 10.1 26.7 16 21.9 26.7 16 26.7zm5.87-8c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.5-.16-.72.16-.22.32-.83 1.05-1.02 1.26-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.37.48-.56.16-.19.22-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.52-.54-.72-.55h-.62c-.22 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68s1.15 3.1 1.31 3.32c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.46.2 2.01.12.61-.09 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.37z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- CARGADOR -->
+<div id="loader" role="status" aria-live="polite" aria-label="Cargando Cervezas de León">
+  <div class="ld-half ld-top"></div>
+  <div class="ld-half ld-bot"></div>
+  <div class="ld-core">
+    <svg class="ld-glass" viewBox="0 0 400 600" aria-hidden="true">
+      <defs>
+        <clipPath id="ld-clip"><path d="M76 52 H324 L289 502 Q287 528 268 528 H132 Q113 528 111 502 Z"/></clipPath>
+        <linearGradient id="ld-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC857"/><stop offset=".55" stop-color="#F5A623"/><stop offset="1" stop-color="#B8650A"/></linearGradient>
+      </defs>
+      <g clip-path="url(#ld-clip)">
+        <g class="ld-liquid">
+          <rect x="0" y="40" width="400" height="560" fill="url(#ld-liq)"/>
+          <g class="ld-foam" fill="#FFE7B0"><circle cx="100" cy="40" r="22"/><circle cx="150" cy="30" r="26"/><circle cx="205" cy="34" r="24"/><circle cx="255" cy="28" r="26"/><circle cx="300" cy="40" r="22"/></g>
+        </g>
+      </g>
+      <path d="M64 40 H336 L300 508 Q298 540 268 540 H132 Q102 540 100 508 Z" fill="none" stroke="rgba(255,231,176,.6)" stroke-width="6"/>
+    </svg>
+    <div class="ld-count"><span id="ld-num">0</span>%</div>
+    <div class="ld-msg" id="ld-msg">Destapando…</div>
+    <div class="ld-brand">CERVEZAS DE LEÓN</div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="topbar" aria-hidden="true"></div>
+<div class="tube" aria-hidden="true">
+  <div class="tube-glass"><div class="tube-fill"><i></i><i></i><i></i><i></i></div></div>
+  <span class="tube-label" id="tube-label">NIVEL 0 %</span>
+</div>
+
+<!-- ENCABEZADO -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="#inicio" aria-label="Cervezas de León, ir al inicio">
+      <svg class="logo-cap" aria-hidden="true"><use href="#cap"/></svg>
+      <span class="logo-txt"><b>Cervezas</b><em>de León</em></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#marcas">Marcas</a>
+      <a href="#familias">Familias</a>
+      <a href="#elige">Elige</a>
+      <a href="#tour">Tour</a>
+      <a href="#casa">La casa</a>
+      <a href="#visitanos">Visítanos</a>
+      <a href="#preguntas">Preguntas</a>
+      <span class="nav-ind" aria-hidden="true"></span>
+    </nav>
+    <span class="pill pill-sm" data-status-wrap><i class="dot"></i><span data-status>Consulta el horario</span></span>
+    <a class="btn btn-primary btn-sm hdr-cta" href="#contacto" data-wa data-wa-text="Hola, vi su página web y quiero platicar con ustedes.">Escríbenos</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#marcas" style="--i:0">Marcas</a>
+    <a href="#familias" style="--i:1">Familias</a>
+    <a href="#elige" style="--i:2">Elige</a>
+    <a href="#tour" style="--i:3">Tour</a>
+    <a href="#casa" style="--i:4">La casa</a>
+    <a href="#visitanos" style="--i:5">Visítanos</a>
+    <a href="#preguntas" style="--i:6">Preguntas</a>
+  </nav>
+  <div class="menu-foot">
+    <span class="pill"><i class="dot"></i><span data-status>Consulta el horario</span></span>
+    <a class="btn btn-primary" href="#contacto" data-wa data-wa-text="Hola, vi su página web y quiero platicar con ustedes.">Escríbenos por WhatsApp</a>
+    <p class="mono">Miguel de Cervantes Saavedra 615 B<br>Col. Vista Hermosa, León, Gto.</p>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- 7.1 HERO -->
+<section class="hero" id="inicio" data-scrub="out" aria-labelledby="h1">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="lights"></div>
+    <div class="blob blob-a"></div>
+    <div class="blob blob-r"></div>
+    <canvas id="bubbles"></canvas>
+    <div class="hero-big">LEÓN</div>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-tags" data-reveal="fade">
+        <span class="chip"><i class="dot dot-red"></i>Depósito de cervezas · León, Gto.</span>
+        <span class="pill"><i class="dot"></i><span data-status>Consulta el horario</span></span>
+      </div>
+      <h1 class="h1" id="h1"><span class="sr-only">Cervezas de León, depósito de cervezas en León, Guanajuato: </span><span class="ln" style="--i:0"><span>Si tú tienes</span></span><span class="ln" style="--i:1"><span>el tiempo,</span></span><span class="ln" style="--i:2"><span>yo tengo la</span></span><span class="ln ln-script" style="--i:3"><span><em class="script grad">cerveza.</em><svg class="ul" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path id="ul-path" d="M0 10 q12.5 -9 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0" fill="none" stroke="url(#ul-g)" stroke-width="3.2" stroke-linecap="round"/><defs><linearGradient id="ul-g" x1="0" x2="1"><stop offset="0" stop-color="#E4262B"/><stop offset="1" stop-color="#F5A623"/></linearGradient></defs></svg></span></span></h1>
+      <p class="lead" data-reveal="up" style="--d:.5s">Nacionales, importadas y artesanales, bien frías y a un mensaje de distancia. Tu depósito en la Col. Vista Hermosa, León.</p>
+      <div class="cta-row" data-reveal="up" style="--d:.6s">
+        <a class="btn btn-primary btn-lg magnetic" href="#contacto" data-wa data-wa-text="Hola, vi su página. ¿Qué cervezas tienen hoy?">Quiero mi cerveza bien fría</a>
+        <a class="btn btn-glass btn-lg magnetic" href="#familias">Ver qué hay en el refri <span aria-hidden="true">↓</span></a>
+      </div>
+      <ul class="checks" data-reveal="up" style="--d:.7s">
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Nacionales</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Importadas</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Artesanales</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="glass-wrap" id="glass-wrap">
+        <div class="orbits">
+          <svg class="ring ring-a" viewBox="0 0 600 600"><defs><path id="ring-p" d="M300,300 m-262,0 a262,262 0 1,1 524,0 a262,262 0 1,1 -524,0"/></defs><text><textPath href="#ring-p" textLength="1640" lengthAdjust="spacing">NACIONALES • IMPORTADAS • ARTESANALES • BIEN FRÍAS • NACIONALES • IMPORTADAS • ARTESANALES • BIEN FRÍAS • </textPath></text></svg>
+          <svg class="ring ring-b" viewBox="0 0 600 600"><circle cx="300" cy="300" r="226" fill="none" stroke="rgba(255,231,176,.28)" stroke-width="1.5" stroke-dasharray="2 9" stroke-linecap="round"/></svg>
+          <div class="orbit">
+            <div class="o-item" style="--a:20deg"><div class="o-fix"><span class="chip glassy">04 °C</span></div></div>
+            <div class="o-item" style="--a:140deg"><div class="o-fix"><span class="chip glassy">Vista Hermosa</span></div></div>
+            <div class="o-item" style="--a:260deg"><div class="o-fix"><span class="chip glassy">+ artesanales</span></div></div>
+          </div>
+        </div>
+        <div class="glass-scroll">
+          <div class="glass-tilt" id="glass-tilt">
+            <div class="glass-float">
+              <svg class="glass-svg" viewBox="0 0 400 600">
+                <defs>
+                  <clipPath id="gl-clip"><path d="M76 52 H324 L289 502 Q287 528 268 528 H132 Q113 528 111 502 Z"/></clipPath>
+                  <linearGradient id="gl-liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC857"/><stop offset=".5" stop-color="#F5A623"/><stop offset="1" stop-color="#B8650A"/></linearGradient>
+                  <linearGradient id="gl-side" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+                  <linearGradient id="gl-glint" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+                </defs>
+                <g clip-path="url(#gl-clip)">
+                  <rect x="0" y="0" width="400" height="600" fill="rgba(255,231,176,.05)"/>
+                  <g transform="translate(0 0)">
+                    <g class="wave w2"><path d="M0 80 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V560 H0 Z" fill="#FFC857" opacity=".6"/></g>
+                    <g class="wave w1"><path d="M0 92 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V560 H0 Z" fill="url(#gl-liq)"/></g>
+                  </g>
+                  <g class="gl-foam" fill="#FFE7B0">
+                    <circle cx="96" cy="78" r="20"/><circle cx="130" cy="70" r="24"/><circle cx="168" cy="76" r="22"/><circle cx="205" cy="66" r="26"/><circle cx="244" cy="76" r="22"/><circle cx="280" cy="70" r="24"/><circle cx="312" cy="80" r="18"/><circle cx="150" cy="92" r="14"/><circle cx="262" cy="92" r="15"/>
+                  </g>
+                  <g class="gl-bubbles" fill="rgba(255,243,214,.75)">
+                    <circle cx="130" cy="520" r="3" style="--t:6s;--dl:-1s"/><circle cx="160" cy="520" r="2" style="--t:5s;--dl:-3s"/><circle cx="190" cy="520" r="4" style="--t:8s;--dl:-2s"/><circle cx="215" cy="520" r="2.5" style="--t:7s;--dl:-5s"/><circle cx="245" cy="520" r="3.5" style="--t:9s;--dl:-4s"/><circle cx="275" cy="520" r="2" style="--t:5.5s;--dl:-1.5s"/>
+                    <circle cx="145" cy="520" r="1.5" style="--t:4.5s;--dl:-2.5s"/><circle cx="175" cy="520" r="3" style="--t:7.5s;--dl:-6s"/><circle cx="202" cy="520" r="2" style="--t:6.5s;--dl:-.5s"/><circle cx="230" cy="520" r="4" style="--t:8.5s;--dl:-7s"/><circle cx="258" cy="520" r="1.8" style="--t:4s;--dl:-3.5s"/><circle cx="285" cy="520" r="3" style="--t:6s;--dl:-5.5s"/>
+                    <circle cx="120" cy="520" r="2.2" style="--t:7s;--dl:-2.2s"/><circle cx="185" cy="520" r="1.6" style="--t:5s;--dl:-4.2s"/><circle cx="238" cy="520" r="2.6" style="--t:9s;--dl:-8s"/><circle cx="268" cy="520" r="3.2" style="--t:6.8s;--dl:-1.2s"/>
+                  </g>
+                  <rect x="76" y="40" width="260" height="500" fill="url(#gl-side)"/>
+                  <g class="glint"><rect x="-80" y="0" width="60" height="600" fill="url(#gl-glint)" transform="skewX(-18)"/></g>
+                </g>
+                <g class="gl-rim" fill="#FFE7B0"><circle cx="110" cy="44" r="18"/><circle cx="180" cy="36" r="22"/><circle cx="262" cy="38" r="20"/><circle cx="305" cy="46" r="15"/></g>
+                <path d="M64 40 H336 L300 508 Q298 540 268 540 H132 Q102 540 100 508 Z" fill="none" stroke="rgba(255,231,176,.55)" stroke-width="3" stroke-linejoin="round"/>
+              </svg>
+              <div class="glass-reflect"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-base" aria-hidden="true">
+    <div class="mq mq-mini"><div class="mq-track"><span>BIEN FRÍAS ✦ NACIONALES ✦ IMPORTADAS ✦ ARTESANALES ✦ BIEN FRÍAS ✦ NACIONALES ✦ IMPORTADAS ✦ ARTESANALES ✦ </span><span>BIEN FRÍAS ✦ NACIONALES ✦ IMPORTADAS ✦ ARTESANALES ✦ BIEN FRÍAS ✦ NACIONALES ✦ IMPORTADAS ✦ ARTESANALES ✦ </span></div></div>
+    <div class="scroll-cue"><span class="mono">Desliza</span><i></i></div>
+  </div>
+</section>
+
+<!-- 7.2 MARCAS -->
+<section class="sec cream foam-top" id="marcas" aria-labelledby="h-marcas">
+  <div class="wrap">
+    <p class="mono label label-ink" data-reveal="fade">Algunas marcas que verás en el refri</p>
+    <h2 class="sr-only" id="h-marcas">Marcas de cerveza que puedes encontrar en Cervezas de León</h2>
+  </div>
+  <div class="mq mq-big" aria-hidden="false">
+    <div class="mq-track" data-mq>
+      <div class="mq-set"><span class="mq-i">Heineken</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Miller Lite</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Blue Moon</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Tecate</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Indio</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Dos Equis</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Bohemia</span><svg class="hop"><use href="#hop"/></svg></div>
+      <div class="mq-set" aria-hidden="true"><span class="mq-i">Heineken</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Miller Lite</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Blue Moon</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Tecate</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Indio</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Dos Equis</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Bohemia</span><svg class="hop"><use href="#hop"/></svg></div>
+    </div>
+  </div>
+  <div class="mq mq-big mq-rev">
+    <div class="mq-track" data-mq>
+      <div class="mq-set"><span class="mq-i">Amstel Ultra</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Estrella Galicia</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Carta Blanca</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Miller High Life</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Erdinger</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Lucifer</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Picudo</span><svg class="hop"><use href="#hop"/></svg></div>
+      <div class="mq-set" aria-hidden="true"><span class="mq-i">Amstel Ultra</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Estrella Galicia</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Carta Blanca</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Miller High Life</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Erdinger</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Lucifer</span><svg class="hop"><use href="#hop"/></svg><span class="mq-i">Picudo</span><svg class="hop"><use href="#hop"/></svg></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="marcas-note" data-reveal="up">El surtido cambia. <a class="link-ink" href="#contacto" data-wa data-wa-text="Hola, vi su página. Busco una cerveza en particular, ¿la tienen?">Pregúntanos por la que buscas →</a></p>
+  </div>
+</section>
+
+<!-- 7.3 MANIFIESTO -->
+<section class="manifesto" id="manifiesto" data-scrub="pin" aria-labelledby="h-manifiesto">
+  <div class="mf-stage">
+    <div class="mf-bg" aria-hidden="true">
+      <div class="mf-big">LEÓN</div>
+      <i class="mf-b mf-b1"></i><i class="mf-b mf-b2"></i><i class="mf-b mf-b3"></i>
+    </div>
+    <div class="wrap mf-in">
+      <h2 class="sr-only" id="h-manifiesto">Manifiesto: aquí no hay prisa</h2>
+      <p class="mono label" data-reveal="fade">01 / Manifiesto</p>
+      <p class="mf-text" id="mf-text">Aquí no hay prisa. Hay un refri que no se cansa de enfriar y una buena razón para quedarse otro rato. <strong>Nacionales</strong> para el diario, <strong>importadas</strong> para el antojo, <strong>artesanales</strong> para el que quiere descubrir algo nuevo. Tú pones el tiempo. Nosotros, la cerveza.</p>
+      <div class="mf-cta" id="mf-cta">
+        <a class="btn btn-primary btn-lg magnetic" href="#contacto" data-wa data-wa-text="Hola, estoy listo para pasar por unas cervezas. ¿Qué hay hoy?">Estoy listo, ¿qué hay hoy?</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.4 FAMILIAS -->
+<section class="sec fam" id="familias" aria-labelledby="h-fam">
+  <div class="wrap fam-head">
+    <p class="mono label" data-reveal="fade">02 / Familias</p>
+    <h2 class="h2" id="h-fam" data-reveal="up">Tres formas de <span class="script grad">brindar.</span></h2>
+  </div>
+  <div class="fam-pin" id="fam-pin">
+    <div class="fam-stage">
+      <div class="wrap fam-grid">
+        <ol class="fam-index" aria-hidden="true">
+          <li style="--f:0"><span class="mono">01</span><i></i></li>
+          <li style="--f:0"><span class="mono">02</span><i></i></li>
+          <li style="--f:0"><span class="mono">03</span><i></i></li>
+        </ol>
+        <div class="fam-counter mono" id="fam-counter" aria-hidden="true">01/03</div>
+        <div class="fam-sweep" aria-hidden="true"><i></i></div>
+
+        <article class="chap" data-name="Nacionales">
+          <div class="chap-text">
+            <p class="mono tag">01 · Nacionales</p>
+            <h3>Las de toda la vida, bien frías.</h3>
+            <p>Latas y botellas listas para la carnita, el partido o ese “vamos por unas” de último momento.</p>
+            <ul class="chips"><li>Tecate</li><li>Indio</li><li>Dos Equis</li><li>Bohemia</li><li>Carta Blanca</li></ul>
+            <a class="btn btn-primary magnetic" href="#contacto" data-wa data-wa-text="Hola, ¿qué cervezas nacionales tienen hoy?">Quiero mis nacionales</a>
+          </div>
+          <div class="chap-media" data-reveal="plain">
+            <div class="media-clip">
+              <img src="assets/img/007-foto.jpg" alt="Refrigerador de doble puerta con cervezas Heineken, Dos Equis, Tecate e Indio en latas y botellas" width="900" height="1125" loading="lazy" style="object-position:50% 45%">
+              <span class="media-label glassy">Nacionales</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="chap" data-name="Importadas">
+          <div class="chap-text">
+            <p class="mono tag">02 · Importadas</p>
+            <h3>Cuando se antoja algo distinto.</h3>
+            <p>Más carácter, otras latitudes y la rodaja de naranja que ya sabes que va con una Blue Moon.</p>
+            <ul class="chips"><li>Heineken</li><li>Amstel Ultra</li><li>Estrella Galicia</li><li>Miller Lite</li><li>Blue Moon</li></ul>
+            <a class="btn btn-primary magnetic" href="#contacto" data-wa data-wa-text="Hola, ¿qué cervezas importadas tienen hoy?">Quiero probar una importada</a>
+          </div>
+          <div class="chap-media" data-reveal="plain">
+            <div class="media-clip">
+              <img src="assets/img/vaso-bluemoon.jpg" alt="Vaso de cerveza Blue Moon con rodaja de naranja sobre una barra de madera" width="610" height="585" loading="lazy" style="object-position:50% 50%">
+              <span class="media-label glassy">Importadas</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="chap" data-name="Artesanales">
+          <div class="chap-text">
+            <p class="mono tag">03 · Artesanales</p>
+            <h3>La que no sabías que buscabas.</h3>
+            <p>Etiquetas con historia en una repisa iluminada. Pregúntanos cuáles tenemos hoy y te recomendamos una.</p>
+            <ul class="chips"><li>Picudo (American Pale Ale)</li><li>Las de la repisa</li></ul>
+            <a class="btn btn-primary magnetic" href="#contacto" data-wa data-wa-text="Hola, ¿qué cervezas artesanales tienen hoy?">Quiero descubrir una artesanal</a>
+          </div>
+          <div class="chap-media" data-reveal="plain">
+            <div class="media-clip">
+              <img src="assets/img/003-foto.jpg" alt="Repisa de madera iluminada con cervezas artesanales y refrigeradores en Cervezas de León" width="900" height="1125" loading="lazy" style="object-position:55% 62%">
+              <span class="media-label glassy">Artesanales</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.5 ELIGE -->
+<section class="sec cream foam-top" id="elige" data-scrub="view" aria-labelledby="h-elige">
+  <div class="wrap elige-grid">
+    <div class="elige-copy">
+      <p class="mono label label-ink" data-reveal="fade">03 / Tu plan</p>
+      <h2 class="h2 ink" id="h-elige" data-reveal="up">¿No sabes cuál llevarte? <span class="script red">Dinos el plan.</span></h2>
+      <p class="lead ink-soft" data-reveal="up" style="--d:.1s">Elige una ocasión y te decimos por dónde empezar. Lo demás lo confirmamos por WhatsApp.</p>
+      <div class="big-cap" aria-hidden="true">
+        <svg class="big-cap-txt" viewBox="0 0 200 200"><defs><path id="cap-p" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#cap-p" textLength="480" lengthAdjust="spacing">CERVEZAS DE LEÓN • 12:00 • CERVEZAS DE LEÓN • 12:00 • </textPath></text></svg>
+        <svg class="big-cap-ico"><use href="#cap"/></svg>
+      </div>
+    </div>
+    <div class="elige-card card glow" data-reveal="up" style="--d:.15s">
+      <p class="mono tag">01 · El plan</p>
+      <fieldset class="plans">
+        <legend class="sr-only">Elige tu plan</legend>
+        <label class="plan"><input type="radio" name="plan" value="carnita"><span>Carnita con los cuates</span></label>
+        <label class="plan"><input type="radio" name="plan" value="partido"><span>Partido y botana</span></label>
+        <label class="plan"><input type="radio" name="plan" value="cena"><span>Cena o plan tranquilo</span></label>
+        <label class="plan"><input type="radio" name="plan" value="probar"><span>Quiero probar algo nuevo</span></label>
+      </fieldset>
+      <div class="result" id="result" aria-live="polite">
+        <svg class="mini-glass" viewBox="0 0 120 160" aria-hidden="true">
+          <defs><clipPath id="mg-clip"><path d="M20 12 H100 L90 140 Q89 150 80 150 H40 Q31 150 30 140 Z"/></clipPath></defs>
+          <g clip-path="url(#mg-clip)"><rect id="mg-liq" x="0" y="12" width="120" height="150" fill="#F5A623" style="transform:translateY(100%)"/></g>
+          <path d="M18 10 H102 L91 141 Q90 152 80 152 H40 Q30 152 29 141 Z" fill="none" stroke="rgba(255,231,176,.6)" stroke-width="3" stroke-linejoin="round"/>
+        </svg>
+        <div class="result-body">
+          <h3 id="res-title">Elige un plan y te damos el primer trago.</h3>
+          <p id="res-text"></p>
+          <ul class="chips chips-dark" id="res-chips"></ul>
+          <a class="btn btn-primary" id="res-cta" href="#contacto" data-wa data-wa-text="Hola, vi su página y quiero saber qué tienen hoy." hidden>Pregunta si la tienen hoy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.6 TOUR -->
+<section class="sec tour" id="tour" aria-labelledby="h-tour">
+  <div class="wrap tour-head">
+    <p class="mono label" data-reveal="fade">04 / La casa por dentro</p>
+    <h2 class="h2" id="h-tour" data-reveal="up">Date una vuelta por <span class="script grad">la casa.</span></h2>
+  </div>
+  <div class="tour-pin" id="tour-pin">
+    <div class="tour-stage">
+      <div class="tour-scene">
+        <div class="tour-floor" aria-hidden="true"></div>
+        <div class="ring" id="ring">
+          <figure class="panel" data-cap="La entrada"><img src="assets/img/015-foto.jpg" alt="Entrada de Cervezas de León con promociones, refrigeradores y letreros de cerveza" width="800" height="1000" loading="lazy"><figcaption class="glassy">La entrada</figcaption></figure>
+          <figure class="panel" data-cap="El refri de cervezas"><img src="assets/img/007-foto.jpg" alt="Refrigerador de doble puerta lleno de cervezas nacionales e importadas" width="800" height="1000" loading="lazy"><figcaption class="glassy">El refri de cervezas</figcaption></figure>
+          <figure class="panel" data-cap="Blue Moon con naranja"><img src="assets/img/vaso-bluemoon.jpg" alt="Vaso de Blue Moon con rodaja de naranja" width="610" height="585" loading="lazy"><figcaption class="glassy">Blue Moon con naranja</figcaption></figure>
+          <figure class="panel" data-cap="La repisa y los refris"><img src="assets/img/003-foto.jpg" alt="Repisa de madera iluminada con cervezas artesanales y refrigeradores" width="800" height="1000" loading="lazy"><figcaption class="glassy">La repisa y los refris</figcaption></figure>
+          <figure class="panel" data-cap="Latas, vaso y partido"><img src="assets/img/004-foto.jpg" alt="Latas de Miller Lite y un vaso de cerveza con el partido en la televisión" width="800" height="1000" loading="lazy"><figcaption class="glassy">Latas, vaso y partido</figcaption></figure>
+          <figure class="panel" data-cap="Paredes con carteles de cervecería"><img src="assets/img/010-foto.jpg" alt="Pared con carteles de cervecerías como Picudo, Lucifer y Erdinger" width="800" height="1000" loading="lazy"><figcaption class="glassy">Carteles de cervecería</figcaption></figure>
+          <figure class="panel" data-cap="Refri de bebidas listas"><img src="assets/img/005-foto.jpg" alt="Refrigerador rojo con bebidas listas para llevar a 4 grados" width="800" height="1000" loading="lazy"><figcaption class="glassy">Refri de bebidas listas</figcaption></figure>
+          <figure class="panel" data-cap="Promos en la reja"><img src="assets/img/014-foto.jpg" alt="Fachada con reja y tablero de promociones de Cervezas de León" width="800" height="1000" loading="lazy"><figcaption class="glassy">Promos en la reja</figcaption></figure>
+        </div>
+      </div>
+      <p class="tour-cap mono" id="tour-cap" aria-live="off">01 / 08 — La entrada</p>
+      <div class="tour-dots" id="tour-dots" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="wrap tour-cta" data-reveal="up">
+    <a class="btn btn-primary btn-lg magnetic" href="#visitanos">Quiero pasar a conocerlos</a>
+  </div>
+</section>
+
+<!-- 7.7 LA CASA (bento) -->
+<section class="sec casa" id="casa" aria-labelledby="h-casa">
+  <div class="wrap">
+    <p class="mono label" data-reveal="fade">05 / Por qué regresar</p>
+    <h2 class="h2 casa-h" id="h-casa" data-reveal="up">Un depósito de barrio con el refri <span class="script grad">bien surtido.</span></h2>
+    <div class="bento">
+      <article class="card glow b-a" data-reveal="up">
+        <img class="b-a-img" src="assets/img/007-foto.jpg" alt="" width="900" height="1125" loading="lazy" aria-hidden="true">
+        <div class="ice" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="b-in">
+          <p class="mono tag">Fría como debe ser</p>
+          <div class="temp"><span id="temp-num">25</span><small>°C</small></div>
+          <p>Refris encendidos para que tu cerveza llegue helada.</p>
+        </div>
+        <i class="line" aria-hidden="true"></i>
+      </article>
+      <article class="card glow b-b" data-reveal="up" style="--d:.08s">
+        <p class="mono tag">Tres familias, un solo lugar</p>
+        <div class="rot" id="rot"><span class="on">Nacionales</span><span>Importadas</span><span>Artesanales</span></div>
+        <p>Del clásico de siempre a la etiqueta que nadie de tu grupo conoce.</p>
+        <i class="line" aria-hidden="true"></i>
+      </article>
+      <article class="card glow b-c" data-reveal="up" style="--d:.12s">
+        <p class="mono tag">¿La tienen? Pregunta.</p>
+        <div class="chat" aria-hidden="true">
+          <div class="msg me">¿Tienen Blue Moon?</div>
+          <div class="msg typing"><i></i><i></i><i></i></div>
+          <div class="msg them">Escríbenos y te confirmamos 🍺</div>
+        </div>
+        <a class="btn btn-wa btn-sm" href="#contacto" data-wa data-wa-text="Hola, vi su página. ¿Tienen Blue Moon?"><svg class="ico"><use href="#wa-ico"/></svg>Escribir ahora</a>
+        <i class="line" aria-hidden="true"></i>
+      </article>
+      <article class="card glow b-d" data-reveal="up" style="--d:.05s">
+        <p class="mono tag">Paga como quieras</p>
+        <div class="reader" aria-hidden="true"><div class="pos"></div><div class="paycard"></div></div>
+        <p>Aceptamos tarjetas de crédito, débito y vales.</p>
+        <i class="line" aria-hidden="true"></i>
+      </article>
+      <article class="card glow b-e" data-reveal="up" style="--d:.1s">
+        <p class="mono tag">En Vista Hermosa</p>
+        <svg class="map" viewBox="0 0 240 110" aria-hidden="true"><g fill="none" stroke="rgba(255,231,176,.22)" stroke-width="2"><path d="M0 30 H240M0 78 H240M50 0 V110M120 0 V110M190 0 V110M0 100 L240 10"/></g><circle class="pin-pulse" cx="120" cy="54" r="8" fill="none" stroke="#E4262B" stroke-width="2"/><circle cx="120" cy="54" r="5" fill="#E4262B"/></svg>
+        <p>Miguel de Cervantes Saavedra 615 B, León.</p>
+        <i class="line" aria-hidden="true"></i>
+      </article>
+      <article class="card glow b-f" data-reveal="up" style="--d:.15s">
+        <p class="mono tag">Con responsabilidad</p>
+        <div class="seal" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#E4262B" stroke-width="3" stroke-dasharray="3 6"/></svg><b>18+</b></div>
+        <p>Venta solo a mayores de edad.</p>
+        <i class="line" aria-hidden="true"></i>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7.8 LLEGADA -->
+<section class="arrive" id="llegada" data-scrub="pin" aria-labelledby="h-llegada">
+  <div class="arrive-stage">
+    <h2 class="zoom-title" id="h-llegada" aria-label="Aquí te esperamos.">Aquí te esperamos.</h2>
+    <div class="zoom-frame">
+      <div class="zoom-media">
+        <img src="assets/img/015-foto.jpg" alt="Entrada de Cervezas de León en la colonia Vista Hermosa, con promociones, refrigeradores y letreros de cerveza" width="1200" height="900" loading="lazy" style="object-position:50% 42%">
+      </div>
+    </div>
+    <div class="arrive-info">
+      <div class="wrap arrive-in">
+        <p class="mono tag">Col. Vista Hermosa</p>
+        <address>Miguel de Cervantes Saavedra 615 B,<br>Col. Vista Hermosa, León, Gto.</address>
+        <span class="pill"><i class="dot"></i><span data-status>Consulta el horario</span></span>
+        <a class="btn btn-primary btn-lg magnetic" href="https://www.google.com/maps/search/?api=1&amp;query=Miguel+de+Cervantes+Saavedra+615+B+Vista+Hermosa+Leon+Guanajuato" target="_blank" rel="noopener">Voy para allá</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.9 VISÍTANOS -->
+<section class="sec visit" id="visitanos" aria-labelledby="h-visit">
+  <div class="wrap">
+    <p class="mono label" data-reveal="fade">06 / Horario</p>
+    <h2 class="h2" id="h-visit" data-reveal="up">Abrimos a las 12. <span class="script grad">Tú pones la hora.</span></h2>
+    <div class="visit-grid">
+      <div class="hours card" data-reveal="up">
+        <span class="pill pill-lg"><i class="dot"></i><span data-status>Consulta el horario</span></span>
+        <div class="axis mono" aria-hidden="true"><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span><span>22</span></div>
+        <ul class="rows" id="rows">
+          <li class="row" data-d="1" style="--l:0%;--w:90%"><span class="day mono">Lun</span><div class="track"><i class="bar"></i></div><span class="hrs mono">12:00–21:00</span></li>
+          <li class="row closed" data-d="2"><span class="day mono">Mar</span><div class="track"><i class="stripes"></i><b class="stamp">Cerrado</b></div><span class="hrs mono">Cerrado</span></li>
+          <li class="row" data-d="3" style="--l:0%;--w:90%"><span class="day mono">Mié</span><div class="track"><i class="bar"></i></div><span class="hrs mono">12:00–21:00</span></li>
+          <li class="row" data-d="4" style="--l:0%;--w:90%"><span class="day mono">Jue</span><div class="track"><i class="bar"></i></div><span class="hrs mono">12:00–21:00</span></li>
+          <li class="row" data-d="5" style="--l:0%;--w:100%"><span class="day mono">Vie</span><div class="track"><i class="bar"></i></div><span class="hrs mono">12:00–22:00</span></li>
+          <li class="row" data-d="6" style="--l:0%;--w:100%"><span class="day mono">Sáb</span><div class="track"><i class="bar"></i></div><span class="hrs mono">12:00–22:00</span></li>
+          <li class="row" data-d="0" style="--l:0%;--w:60%"><span class="day mono">Dom</span><div class="track"><i class="bar"></i></div><span class="hrs mono">12:00–18:00</span></li>
+        </ul>
+      </div>
+      <div class="mapbox" data-reveal="up" style="--d:.1s">
+        <div class="map-frame">
+          <svg class="map-bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="rgba(255,231,176,.18)" stroke-width="3"><path d="M0 70 H400M0 160 H400M0 240 H400M70 0 V300M170 0 V300M280 0 V300M0 280 L400 20"/></g><circle cx="200" cy="150" r="9" fill="#E4262B"/></svg>
+          <iframe src="https://www.google.com/maps?q=Miguel+de+Cervantes+Saavedra+615+B+Vista+Hermosa+Leon+Guanajuato&amp;output=embed" loading="lazy" title="Mapa de Cervezas de León" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <address class="addr">Miguel de Cervantes Saavedra 615 B, Col. Vista Hermosa, León, Guanajuato</address>
+        <div class="cta-row">
+          <a class="btn btn-primary magnetic" href="https://www.google.com/maps/search/?api=1&amp;query=Miguel+de+Cervantes+Saavedra+615+B+Vista+Hermosa+Leon+Guanajuato" target="_blank" rel="noopener">Voy para allá</a>
+          <a class="btn btn-glass magnetic" href="#contacto" data-wa data-wa-text="Hola, antes de ir quiero preguntar si tienen una cerveza en particular.">Antes de ir, pregunta</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.10 PREGUNTAS -->
+<section class="sec cream foam-top" id="preguntas" aria-labelledby="h-faq">
+  <div class="wrap faq-wrap">
+    <p class="mono label label-ink" data-reveal="fade">07 / Dudas</p>
+    <h2 class="h2 ink" id="h-faq" data-reveal="up">Lo que más nos <span class="script red">preguntan.</span></h2>
+    <div class="faq" id="faq">
+      <div class="qa" data-reveal="up">
+        <h3><button type="button" aria-expanded="false" aria-controls="a1" id="q1"><span>¿Qué cervezas venden?</span><i class="plus" aria-hidden="true"></i></button></h3>
+        <div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Nacionales, importadas y artesanales.</p></div></div>
+      </div>
+      <div class="qa" data-reveal="up">
+        <h3><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span>¿Cuál es el horario?</span><i class="plus" aria-hidden="true"></i></button></h3>
+        <div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>Lunes, miércoles y jueves de 12:00 a 21:00; viernes y sábado de 12:00 a 22:00; domingo de 12:00 a 18:00. Los martes cerramos.</p></div></div>
+      </div>
+      <div class="qa" data-reveal="up">
+        <h3><button type="button" aria-expanded="false" aria-controls="a3" id="q3"><span>¿Dónde están?</span><i class="plus" aria-hidden="true"></i></button></h3>
+        <div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>En Miguel de Cervantes Saavedra 615 B, Col. Vista Hermosa, León, Guanajuato.</p></div></div>
+      </div>
+      <div class="qa" data-reveal="up">
+        <h3><button type="button" aria-expanded="false" aria-controls="a4" id="q4"><span>¿Cómo sé si tienen la que busco?</span><i class="plus" aria-hidden="true"></i></button></h3>
+        <div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p>Escríbenos por WhatsApp y te confirmamos. <a class="link-ink" href="#contacto" data-wa data-wa-text="Hola, vi su página. ¿Tienen una cerveza en particular?">Escribir por WhatsApp →</a></p></div></div>
+      </div>
+      <div class="qa" data-reveal="up">
+        <h3><button type="button" aria-expanded="false" aria-controls="a5" id="q5"><span>¿Venden a menores de edad?</span><i class="plus" aria-hidden="true"></i></button></h3>
+        <div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p>No. Venta solo a mayores de edad.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7.11 CONTACTO -->
+<section class="sec contact" id="contacto" data-scrub="view" aria-labelledby="h-contact">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="c-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap contact-in">
+    <p class="mono label" data-reveal="fade">08 / Estoy listo</p>
+    <h2 class="h2" id="h-contact" data-reveal="up">Ya tienes el tiempo. <span class="script grad">Nosotros, la cerveza.</span></h2>
+    <p class="lead" data-reveal="up" style="--d:.1s">Cuéntanos qué se te antoja y te respondemos por WhatsApp.</p>
+    <form class="form card-glass" id="form" novalidate data-reveal="up" style="--d:.15s">
+      <div class="field">
+        <label for="f-nombre">Tu nombre</label>
+        <input id="f-nombre" name="nombre" type="text" autocomplete="given-name" required placeholder="¿Cómo te llamas?">
+        <span class="err" id="err-nombre" role="alert"></span>
+      </div>
+      <div class="field">
+        <label for="f-tipo">¿Qué se te antoja?</label>
+        <select id="f-tipo" name="tipo">
+          <option>Nacionales</option>
+          <option>Importadas</option>
+          <option>Artesanales</option>
+          <option>No sé, recomiéndame</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-plan">Cuéntanos el plan <small>(opcional)</small></label>
+        <textarea id="f-plan" name="plan" rows="3" placeholder="Carnita el domingo, partido, cena…"></textarea>
+      </div>
+      <button class="btn btn-primary btn-lg btn-block magnetic" type="submit" id="f-send">Clic aquí y platicamos</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      <a class="direct" href="#contacto" data-wa data-wa-text="Hola, vi su página web y quiero platicar con ustedes.">O escríbenos directo →</a>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- 7.12 PIE -->
+<footer class="foot" aria-label="Pie de página">
+  <div class="foot-big" id="foot-big" aria-hidden="true">CERVEZAS DE LEÓN</div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="#inicio" aria-label="Cervezas de León, ir al inicio"><svg class="logo-cap" aria-hidden="true"><use href="#cap"/></svg><span class="logo-txt"><b>Cervezas</b><em>de León</em></span></a>
+      <p>Si tú tienes el tiempo, yo tengo la cerveza.</p>
+    </div>
+    <nav aria-label="Pie">
+      <p class="mono tag">Navega</p>
+      <ul>
+        <li><a href="#marcas">Marcas</a></li><li><a href="#familias">Familias</a></li><li><a href="#elige">Elige tu plan</a></li><li><a href="#tour">Tour</a></li><li><a href="#visitanos">Visítanos</a></li><li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="mono tag">Dónde y cuándo</p>
+      <address>Miguel de Cervantes Saavedra 615 B<br>Col. Vista Hermosa, León, Gto.</address>
+      <p class="foot-h">Lun, mié, jue 12–21 h<br>Vie y sáb 12–22 h · Dom 12–18 h<br>Martes cerrado</p>
+    </div>
+    <div>
+      <p class="mono tag">Síguenos</p>
+      <p><a class="link-amber" href="https://www.facebook.com/search/pages?q=Cervezas%20de%20Le%C3%B3n" target="_blank" rel="noopener">Búscanos en Facebook →</a></p>
+      <div class="patch"><img src="assets/img/parche-joys.jpg" alt="Parche bordado con el logotipo Joy's Beer que compartió el cliente" width="370" height="560" loading="lazy"></div>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>Disfruta con responsabilidad. Prohibida la venta de bebidas alcohólicas a menores de edad.</p>
+    <p class="mono">© <span id="year">2026</span> Cervezas de León</p>
+    <button class="btn btn-glass btn-sm" type="button" id="to-top">Volver arriba ↑</button>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a class="wa-fab" href="#contacto" data-wa data-wa-text="Hola, vi su página web. ¿Qué cervezas tienen hoy?" aria-label="Escribir por WhatsApp a Cervezas de León">
+  <span class="ring r1"></span><span class="ring r2"></span>
+  <svg class="ico"><use href="#wa-ico"/></svg>
+  <span class="wa-tip" id="wa-tip">¿Qué se te antoja?</span>
+</a>
+
+</body>
+</html>
