@@ -234,6 +234,17 @@ html.js .chap-media.is-in .media-clip{clip-path:inset(0 round 28px)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
 .chips li{padding:8px 14px;border-radius:999px;border:1px solid var(--line);font:500 12px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--foam);background:rgba(255,255,255,.04)}
 
+/* ---------- Barril ---------- */
+.barril{background:var(--bg)}
+.barril-grid{display:grid;gap:28px}
+.barril-copy .h2{margin-bottom:0}
+.barril-copy .chips{margin:24px 0 28px}
+.barril-flyer{border-radius:28px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:0 0 70px -16px rgba(245,166,35,.4)}
+.barril-flyer img{width:100%;aspect-ratio:1;object-fit:cover}
+.barril-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.barril-pics figure{aspect-ratio:3/4;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.barril-pics img{width:100%;height:100%;object-fit:cover}
+
 /* ---------- Elige ---------- */
 .elige-grid{display:grid;gap:36px;align-items:center}
 .big-cap{position:relative;width:min(70vw,200px);aspect-ratio:1;margin-top:34px}
@@ -273,6 +284,11 @@ html.js .chap-media.is-in .media-clip{clip-path:inset(0 round 28px)}
 .tour-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,231,176,.25);transition:all .3s}
 .tour-dots i.on{width:26px;border-radius:99px;background:var(--amber)}
 .tour-cap,.tour-floor{display:none}
+.tour-more{margin-top:clamp(40px,6vw,80px)}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.gal figure{position:relative;aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:var(--card)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:10px;bottom:10px;padding:7px 12px;border-radius:999px;font:500 10px/1.2 var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
 .tour-cta{margin-top:30px;display:flex;justify-content:center}
 
 /* ---------- Bento ---------- */
@@ -544,6 +560,12 @@ html.js [data-reveal].is-in{opacity:1;transform:none}
   .bento{grid-template-columns:repeat(2,1fr)}
   .elige-card .plans{grid-template-columns:1fr 1fr}
   .visit-grid{grid-template-columns:1fr}
+
+  .barril-grid{grid-template-columns:1fr 1fr;grid-template-areas:"copy flyer" "pics flyer";gap:40px 56px;align-items:start}
+  .barril-copy{grid-area:copy}
+  .barril-flyer{grid-area:flyer;align-self:center}
+  .barril-pics{grid-area:pics;max-width:460px}
+  .gal{grid-template-columns:repeat(4,1fr);gap:20px}
 }
 
 /* Familias fijadas en pantallas bajas: etiquetas compactas */
@@ -571,6 +593,13 @@ html.js [data-reveal].is-in{opacity:1;transform:none}
   .visit-grid{grid-template-columns:1fr 1fr;gap:40px}
   .foot-grid{grid-template-columns:1.3fr .8fr 1.2fr 1fr}
   .plan span{font-size:1.05rem;min-height:96px}
+}
+
+/* 1024–1199px: menú un poco más compacto para que quepa «Barril» */
+@media (min-width:1024px) and (max-width:1199px){
+  .hdr-in{gap:12px}
+  .nav{gap:0}
+  .nav a{padding:10px 9px;font-size:.85rem}
 }
 
 /* ≥ 1280px */

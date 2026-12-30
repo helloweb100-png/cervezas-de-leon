@@ -34,7 +34,7 @@
   "@context": "https://schema.org",
   "@type": "LiquorStore",
   "name": "Cervezas de León",
-  "description": "Depósito de cervezas nacionales, importadas y artesanales en la Col. Vista Hermosa, León, Guanajuato.",
+  "description": "Depósito de cervezas nacionales, importadas y artesanales, y cerveza de barril de 20 y 29 litros para eventos, en la Col. Vista Hermosa, León, Guanajuato.",
   "image": "assets/img/015-foto.jpg",
   "address": {
     "@type": "PostalAddress",
@@ -55,7 +55,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "¿Qué cervezas venden?", "acceptedAnswer": {"@type": "Answer", "text": "Nacionales, importadas y artesanales."} },
+    {"@type": "Question", "name": "¿Qué cervezas venden?", "acceptedAnswer": {"@type": "Answer", "text": "Nacionales, importadas y artesanales. También cerveza de barril de 20 y 29 litros para eventos."} },
     {"@type": "Question", "name": "¿Cuál es el horario?", "acceptedAnswer": {"@type": "Answer", "text": "Lunes, miércoles y jueves de 12:00 a 21:00; viernes y sábado de 12:00 a 22:00; domingo de 12:00 a 18:00. Los martes cerramos."} },
     {"@type": "Question", "name": "¿Dónde están?", "acceptedAnswer": {"@type": "Answer", "text": "En Miguel de Cervantes Saavedra 615 B, Col. Vista Hermosa, León, Guanajuato."} },
     {"@type": "Question", "name": "¿Cómo sé si tienen la cerveza que busco?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos por WhatsApp y te confirmamos."} },
@@ -124,6 +124,7 @@
     <nav class="nav" aria-label="Principal">
       <a href="#marcas">Marcas</a>
       <a href="#familias">Familias</a>
+      <a href="#barril">Barril</a>
       <a href="#elige">Elige</a>
       <a href="#tour">Tour</a>
       <a href="#casa">La casa</a>
@@ -141,11 +142,12 @@
   <nav aria-label="Menú móvil">
     <a href="#marcas" style="--i:0">Marcas</a>
     <a href="#familias" style="--i:1">Familias</a>
-    <a href="#elige" style="--i:2">Elige</a>
-    <a href="#tour" style="--i:3">Tour</a>
-    <a href="#casa" style="--i:4">La casa</a>
-    <a href="#visitanos" style="--i:5">Visítanos</a>
-    <a href="#preguntas" style="--i:6">Preguntas</a>
+    <a href="#barril" style="--i:2">Barril</a>
+    <a href="#elige" style="--i:3">Elige</a>
+    <a href="#tour" style="--i:4">Tour</a>
+    <a href="#casa" style="--i:5">La casa</a>
+    <a href="#visitanos" style="--i:6">Visítanos</a>
+    <a href="#preguntas" style="--i:7">Preguntas</a>
   </nav>
   <div class="menu-foot">
     <span class="pill"><i class="dot"></i><span data-status>Consulta el horario</span></span>
@@ -350,6 +352,24 @@
   </div>
 </section>
 
+<!-- 7.4b BARRIL -->
+<section class="sec barril" id="barril" aria-labelledby="h-barril">
+  <div class="wrap barril-grid">
+    <div class="barril-copy">
+      <p class="mono label" data-reveal="fade">Para eventos</p>
+      <h2 class="h2" id="h-barril" data-reveal="up">También tenemos <span class="script grad">cerveza de barril.</span></h2>
+      <p class="lead" data-reveal="up" style="--d:.1s">Para tu fiesta, tu reunión o tu evento. Vendemos cerveza de barril de 20 y 29 litros. Escríbenos y te damos informes.</p>
+      <ul class="chips" data-reveal="up" style="--d:.15s"><li>Barril de 20 litros</li><li>Barril de 29 litros</li><li>Para eventos</li></ul>
+      <a class="btn btn-primary btn-lg magnetic" href="#contacto" data-wa data-wa-text="Hola, vi su página. Quiero información de la cerveza de barril de 20 y 29 litros para un evento.">Quiero cerveza de barril</a>
+    </div>
+    <figure class="barril-flyer" data-reveal="up" style="--d:.1s"><img src="assets/img/barril-flyer.jpg" alt="Anuncio de Cervezas de León: cerveza de barril para eventos, con logotipos de Modelo, Tecate Light, Heineken, Indio, Dos Equis y Corona Extra, y el celular 477 154 3162" width="1080" height="1080" loading="lazy"></figure>
+    <div class="barril-pics">
+      <figure data-reveal="up"><img src="assets/img/barril-acero.jpg" alt="Barril de acero inoxidable para cerveza de barril" width="1204" height="1600" loading="lazy"></figure>
+      <figure data-reveal="up" style="--d:.08s"><img src="assets/img/barriles-heineken.jpg" alt="Dos barriles de cerveza, uno de Heineken, con regulador de presión para servir" width="1204" height="1600" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
 <!-- 7.5 ELIGE -->
 <section class="sec cream foam-top" id="elige" data-scrub="view" aria-labelledby="h-elige">
   <div class="wrap elige-grid">
@@ -411,6 +431,15 @@
       </div>
       <p class="tour-cap mono" id="tour-cap" aria-live="off">01 / 08 — La entrada</p>
       <div class="tour-dots" id="tour-dots" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="wrap tour-more">
+    <p class="mono label" data-reveal="fade">Más fotos de la casa</p>
+    <div class="gal">
+      <figure data-reveal="up"><img src="assets/img/refri-desde-reja.jpg" alt="Interior de Cervezas de León visto a través de la reja, con refrigerador de cervezas, letrero de Heineken y neón de Miller" width="1200" height="1600" loading="lazy"><figcaption class="glassy">Vista desde la reja</figcaption></figure>
+      <figure data-reveal="up" style="--d:.06s"><img src="assets/img/neon-miller-refri.jpg" alt="Rincón de la tienda con neón de Miller, letrero de Heineken, refrigerador con cervezas y repisa con vasos cerveceros" width="1200" height="1600" loading="lazy"><figcaption class="glassy">Neón y refris</figcaption></figure>
+      <figure data-reveal="up" style="--d:.12s"><img src="assets/img/repisa-artesanales.jpg" alt="Repisa con cervezas artesanales e importadas como Blue Moon, Minerva, Erdinger y Estrella Galicia" width="900" height="1600" loading="lazy"><figcaption class="glassy">Repisa de artesanales</figcaption></figure>
+      <figure data-reveal="up" style="--d:.18s"><img src="assets/img/refri-vidrio-cervezas.jpg" alt="Refrigerador de puerta de vidrio lleno de cervezas en botella y lata como Guinness, Grolsch, Duvel, Corona, Pacífico y León" width="900" height="1600" loading="lazy"><figcaption class="glassy">Refri de cervezas</figcaption></figure>
     </div>
   </div>
   <div class="wrap tour-cta" data-reveal="up">
@@ -534,7 +563,7 @@
     <div class="faq" id="faq">
       <div class="qa" data-reveal="up">
         <h3><button type="button" aria-expanded="false" aria-controls="a1" id="q1"><span>¿Qué cervezas venden?</span><i class="plus" aria-hidden="true"></i></button></h3>
-        <div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Nacionales, importadas y artesanales.</p></div></div>
+        <div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Nacionales, importadas y artesanales. También cerveza de barril de 20 y 29 litros para eventos. <a class="link-ink" href="#contacto" data-wa data-wa-text="Hola, vi su página. Quiero información de la cerveza de barril de 20 y 29 litros.">Pregunta por el barril →</a></p></div></div>
       </div>
       <div class="qa" data-reveal="up">
         <h3><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span>¿Cuál es el horario?</span><i class="plus" aria-hidden="true"></i></button></h3>
@@ -576,6 +605,7 @@
           <option>Nacionales</option>
           <option>Importadas</option>
           <option>Artesanales</option>
+          <option>Cerveza de barril</option>
           <option>No sé, recomiéndame</option>
         </select>
       </div>
@@ -602,7 +632,7 @@
     <nav aria-label="Pie">
       <p class="mono tag">Navega</p>
       <ul>
-        <li><a href="#marcas">Marcas</a></li><li><a href="#familias">Familias</a></li><li><a href="#elige">Elige tu plan</a></li><li><a href="#tour">Tour</a></li><li><a href="#visitanos">Visítanos</a></li><li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#marcas">Marcas</a></li><li><a href="#familias">Familias</a></li><li><a href="#barril">Barril</a></li><li><a href="#elige">Elige tu plan</a></li><li><a href="#tour">Tour</a></li><li><a href="#visitanos">Visítanos</a></li><li><a href="#preguntas">Preguntas</a></li>
       </ul>
     </nav>
     <div>
