@@ -186,6 +186,7 @@ html.ready .ln>span{transform:none;transition:transform 1s var(--out);transition
 .mq:hover .mq-track{animation-play-state:paused}
 .mq-set{display:flex;align-items:center;flex:none}
 .mq-big{margin-top:clamp(14px,2vw,26px)}
+.mq-big .mq-track{animation-duration:64s}
 .mq-i{font:800 clamp(2.4rem,8vw,6.5rem)/1.1 var(--f-head);letter-spacing:-.035em;text-transform:uppercase;color:var(--ink);padding-inline:clamp(14px,2vw,30px)}
 .mq-set .mq-i:nth-of-type(even){color:transparent;-webkit-text-stroke:1.5px var(--ink)}
 .hop{width:clamp(22px,3vw,40px);height:clamp(22px,3vw,40px);flex:none;animation:spin 12s linear infinite}
@@ -543,6 +544,12 @@ html.js [data-reveal].is-in{opacity:1;transform:none}
   .bento{grid-template-columns:repeat(2,1fr)}
   .elige-card .plans{grid-template-columns:1fr 1fr}
   .visit-grid{grid-template-columns:1fr}
+}
+
+/* Familias fijadas en pantallas bajas: etiquetas compactas */
+@media (min-width:900px) and (max-height:820px){
+  .fam.pinmode .chips{gap:6px;margin:14px 0 18px}
+  .fam.pinmode .chips li{padding:5px 11px}
 }
 
 /* ≥ 1024px */
