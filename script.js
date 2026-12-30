@@ -617,7 +617,7 @@
     carnita: { nombre: 'Carnita con los cuates', t: 'Lager clara, bien fría.', p: 'Ligeras, refrescantes y fáciles de compartir. Lo que primero se acaba en la mesa.', m: ['Tecate', 'Indio', 'Dos Equis', 'Carta Blanca'], c: '#FFD36B' },
     partido: { nombre: 'Partido y botana', t: 'Ligeras en lata.', p: 'Para aguantar los noventa minutos y el tiempo extra.', m: ['Miller Lite', 'Amstel Ultra', 'Tecate Light'], c: '#FFC24A' },
     cena: { nombre: 'Cena o plan tranquilo', t: 'Importadas con buen paso.', p: 'Más cuerpo y carácter para acompañar la plática.', m: ['Heineken', 'Estrella Galicia', 'Blue Moon con naranja'], c: '#F5A623' },
-    probar: { nombre: 'Quiero probar algo nuevo', t: 'Artesanal, para descubrir.', p: 'Sabores que no vienen en la lata de siempre. Pregúntanos cuáles tenemos hoy.', m: ['Picudo (American Pale Ale)', 'La repisa artesanal'], c: '#9A5510' }
+    probar: { nombre: 'Quiero probar algo nuevo', t: 'Artesanal, para descubrir.', p: 'Sabores que no vienen en la lata de siempre. Pregúntanos cuáles tenemos hoy.', m: ['Minerva Stout', 'La repisa artesanal'], c: '#9A5510' }
   };
   let typeTimer = null;
   function initElige() {
